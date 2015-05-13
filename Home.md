@@ -9,10 +9,19 @@ If you get an EACCES error during the npm install, NEVER run it with sudo, just 
 
 Then clone the HomeCooked repository and install the project dependencies:
 <pre><code>git clone https://github.com/hmecookd/HomeCooked.git
-cd HomeCooked/
+
+cd /path/to/HomeCooked/
 npm install
 bower install</code></pre>
 
 To run the client
 <pre><code>cd /path/to/HomeCooked/
 grunt serve</code></pre>
+
+To clean and reinstall the dependencies run
+<pre><code>cd /path/to/HomeCooked/
+git clean -dxf
+npm cache clean
+npm install
+bower cache clean
+bower install</code></pre>
