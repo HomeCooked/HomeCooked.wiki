@@ -1,4 +1,4 @@
-###Deploy through Parse 
+###Deploy on Parse 
 
 Install parse command line https://parse.com/docs/js/guide#cloud-code
 
