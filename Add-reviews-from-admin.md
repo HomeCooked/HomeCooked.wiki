@@ -1,4 +1,4 @@
-- Go to http://homecooked.herokuapp.com/admin/reviews/review/add (or Admin -> Reviews -> add review +)
+- On the Admin panel select "Add +" under Reviews, or go to this direct link http://homecooked.herokuapp.com/admin/reviews/review/add
 - Select the User that adds the review, and the Chef that receives it
 - Select only 1 dish (make sure the dish belongs to the chef by checking the chef's name!)
 - Set Rating and Comment
